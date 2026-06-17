@@ -1,6 +1,7 @@
 *Created and maintained in Markdown using Obsidian
 
 **Address:** **23 Üllői út, Budapest, 1091**
+
 **Contact number:** **+36306812945,** **+447555689947**
 **Email:** saennegras@proton.me  
 **LinkedIn:** https://www.linkedin.com/in/szabo-istvan-keve-6320a9a5  
@@ -43,7 +44,7 @@ Self-motivated and detail-oriented Computer Science student with a strong intere
 - Developing a strong foundation in **logical thinking, code structure, and analytical problem-solving**
 
 #### Programming Exposure (Academic)
-- C#, Java, Rust, JavaScript (Next.js), SQL  
+- C#, Java, Rust, Python, Haskell, PHP (MVC), JavaScript (Next.js Framework, Node.js Runtime Environment, TypeScript), PostgreSQL RDBMS, Unix, Git (GitHub), Markdown, LaTeX
 
 *Knowing a language ≠ being a professional developer in that language.*
 
